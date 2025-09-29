@@ -1,0 +1,95 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+button{
+    cursor: pointer;
+}
+
+body{
+    padding: 16px;
+}
+
+.btn{
+    background: green;
+    padding: 8px 12px;
+    border: none;
+    color: white;
+    border-radius: 4px;
+}
+
+.container {
+    background: rgb(230, 230, 230);
+    display: flex;
+    margin-inline: auto;
+    gap: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    max-width: 720px;
+    border: 1px solid rgb(206, 205, 205);
+}
+
+.container > div{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.btn-container{
+    display: flex;
+    gap: 20px;
+}
+
+.container img{
+    max-width: 320px;
+    width: 100%;
+    /* box-shadow: 2px 3px 10px gray; */
+    border: 2px solid green;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.container p{
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.btn-container{
+    margin-top: auto;
+}
+
+.counter{
+    background: black;
+    color: white;
+    display: flex;
+    border: 1px solid gray;
+
+    span {
+        padding-inline: 12px;
+        display: flex;
+        align-items: center;
+    }
+
+    button{
+        width: 32px;
+        aspect-ratio: 1;
+        font-weight: bold;
+        font-size: 20px;
+        border: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: stretch;
+    }
+
+    .container img{
+        margin-inline: auto;
+    }
+}
