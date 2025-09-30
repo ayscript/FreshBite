@@ -1,18 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FreshBite Cafe</title>
+    <!-- JavaScript File to add cdn links like font awesome and google font to htmls -->
+    <script src="/utils//addCdnLinks.js"></script>
     <script src="utils/authState.js"></script>
-</head>
-<body>
+    <style>
+      /* Center the form nicely */
+      #login-form {
+        max-width: 320px;
+        margin: 50px auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        font-family: Arial, sans-serif;
+      }
+
+      /* Labels */
+      #login-form label {
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+
+      /* Inputs */
+      #login-form input {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        transition: border-color 0.2s;
+      }
+
+      #login-form input:focus {
+        border-color: #f39345;
+        outline: none;
+      }
+
+      /* Button */
+      #login-form button {
+        background-color: #f39345;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+
+      #login-form button:hover {
+        background-color: #e07e2f;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>FreshBites Foods</h1>
     <form id="login-form">
-        <input type="text" id="userName" />
-        <input type="password" id="password" />
-        <button>Login</button>
+      <h2>Login Form</h2>
+      <label for="userName">Username</label>
+      <input type="text" id="userName" placeholder="Enter your username" />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" />
+
+      <button type="submit">Login</button>
     </form>
 
     <script src="login.js"></script>
-</body>
+  </body>
 </html>
