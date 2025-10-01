@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h3>Order #256482</h3>
+
+    <div>
+        <div>
+            <div>
+                <img src="C:\Users\ncc41\Desktop\Web_Development_Files\Pictures\Grill sandwich.png"
+                    alt="Grilled sandwich">
+            </div>
+
+            <div>
+                <h4>Grill Sandwich</p>
+                    <span style="color: #F67F20;">$100</span>
+            </div>
+
+            <div>
+                <input type="number" name="" id="cart1">
+            </div>
+        </div>
+
+        <div>
+            <div>
+                <img src="C:\Users\ncc41\Desktop\Web_Development_Files\Pictures\Grill sandwich.png"
+                    alt="Grilled sandwich">
+            </div>
+
+            <div>
+                <h4>Grill Sandwich</p>
+                    <span style="color: #F67F20;">$30</span>
+            </div>
+
+            <div>
+                <input type="number" name="" id="cart1">
+            </div>
+        </div>
+
+        <div>
+            <div>
+                <img src="C:\Users\ncc41\Desktop\Web_Development_Files\Pictures\Grill sandwich.png"
+                    alt="Grilled sandwich">
+            </div>
+
+            <div>
+                <h4>Grill Sandwich</p>
+                    <span style="color: #F67F20;">$30</span>
+            </div>
+
+            <div>
+                <input type="number" name="" id="cart1">
+            </div>
+        </div>
+
+
+        <div>
+            <table>
+                <tbody>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #ddd;">Subtotal</td>
+                        <td style="padding: 10px; border: 1px solid #ddd;">$100</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #ddd;">Tax</td>
+                        <td style="padding: 10px; border: 1px solid #ddd;">$6</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #ddd;">Charges</td>
+                        <td style="padding: 10px; border: 1px solid #ddd;">$24</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border: 1px solid #ddd;">Total</td>
+                        <td style="padding: 10px; border: 1px solid #ddd;">$130</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div>
+
+        </div>
+
+        <div>
+
+        </div>
+
+        <div style="padding: 10px; margin: 10px;">
+            <button onclick="placeOrder()">Place Order</button>
+        </div>
+
+    </div>
+
+    <script>
+        const menuItems = fetchDataFromLocalStorage("products");
+updateCart(totalInCart, 'cart')
+    </script>
+</body>
+
+</html>

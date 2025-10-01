@@ -13,4 +13,18 @@ function removeItemFromArrayStoredInLocalStorage(key, index){
     return newitem
 }
 
-export { fetchDataFromLocalStorage, removeItemFromArrayStoredInLocalStorage }
+function addObjectDataToDatabase(key, data){
+    const initialData = fetchDataFromLocalStorage(key)
+    const newData = initialData ? [...initialData, data] : [data]
+    localStorage.setItem(key, JSON.stringify(newData))
+    const storedData = fetchDataFromLocalStorage(key)
+
+    return storedData
+}
+
+function updateCart(htmlElement, key){
+    htmlElement.innerHTML = fetchDataFromLocalStorage(key) ? fetchDataFromLocalStorage(key).length : '0'
+    // console.log(htmlElement)
+}
+
+export { fetchDataFromLocalStorage, removeItemFromArrayStoredInLocalStorage, addObjectDataToDatabase, updateCart }
